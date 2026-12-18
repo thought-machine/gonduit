@@ -21,6 +21,7 @@ go_test(
     deps = [
         ":gonduit",
         "//core",
+        "//requests",
         "//responses",
         "//test/server",
         "//third_party/go:gin",
